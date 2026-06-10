@@ -1,0 +1,607 @@
+{
+  "version": "2.0",
+  "guide_title": "애터미 패키지 디자인 가이드",
+  "font_rules": {
+    "summary": "애터미 브랜드 폰트(애터미 M/L/B 또는 DINOT 계열)를 제품명·카피·내용량에 사용해야 한다.",
+    "by_language": {
+      "korean": {
+        "font": "애터미 M (Medium) / 애터미 L (Light) / 애터미 B (Bold)",
+        "usage": "국문 제품명·카피·내용량 모두 애터미 폰트 사용 필수",
+        "regulatory_text": "성분·표시사항·제조업자 등 법규 기재 항목은 Noto Sans CJK 사용 허용"
+      },
+      "english": {
+        "font": "애터미 M / DINOT-M / DINOT-L (카테고리에 따라 상이)",
+        "usage": "영문 제품명·카피는 애터미 M 또는 DINOT 계열 사용 필수",
+        "note": "뷰티/헤어바디 카테고리의 일부 카피·내용량에는 DINOT-L 허용"
+      },
+      "other_languages": {
+        "font": "해당 언어에 최적화된 폰트 (Noto Sans, Arabic 폰트 등)",
+        "usage": "수출용 제품의 수출국 현지 언어는 해당 언어에 맞는 가독성 높은 폰트 사용 가능. 단, 폰트 굵기·크기 위계는 애터미 폰트 시스템에 준하여 적용",
+        "note": "현지어 폰트 사용 시에도 폰트 일관성(동일 폰트 패밀리 내에서 굵기 변화)은 유지해야 함"
+      }
+    },
+    "atomy_font_characteristics": {
+      "atomy_m": "고딕 계열 Medium 웨이트, 획이 균일하고 가독성 높은 산세리프",
+      "atomy_l": "고딕 계열 Light 웨이트, 섬세하고 우아한 느낌",
+      "atomy_b": "고딕 계열 Bold 웨이트, 강조 텍스트에 사용",
+      "dinot_m": "기하학적 산세리프, Medium 웨이트 — 뷰티 영문 제품명",
+      "dinot_l": "기하학적 산세리프, Light 웨이트 — 뷰티 영문 카피"
+    },
+    "violations": [
+      "명백한 시스템 기본 폰트 (Arial, Times New Roman, 굴림, 바탕 등) 사용",
+      "세리프(Serif) 폰트를 제품명·카피에 사용",
+      "제품 내에서 여러 서로 다른 폰트 패밀리를 혼용",
+      "국문·영문 제품명에 손글씨/장식체 계열 폰트 사용"
+    ]
+  },
+  "packaging_type_rules": {
+    "단박스": {
+      "description": "종이 박스 단상자 (Box)",
+      "key_rules": [
+        "전면·측면·후면 구성이 명확히 구분되어야 함",
+        "컬러박스: 세로 전체 면적의 1/3 또는 1/4 (카테고리별 상이)",
+        "Line Box(뷰티·헤어바디 앱솔루트): 단박스 세로 길이의 33%, stroke 2.0~2.4pt",
+        "사방간격(상하좌우 여백)이 파일 기준으로 통일되어야 함",
+        "심볼 스케일: 가로폭 기준 20~35%"
+      ]
+    },
+    "용기": {
+      "description": "병·자·튜브·펌프 등 용기류 (Bottle / Jar / Tube / Pump)",
+      "key_rules": [
+        "전면·후면 구성으로 평가 (측면 구성 없음)",
+        "BI 로고 또는 앱솔루트 BI: 가로폭 기준 50% 이상 (단박스보다 큼)",
+        "심볼 스케일: 가로폭 기준 25~50% (카테고리별 상이)",
+        "컬러박스 없음 — 용기 바디 컬러 또는 라인으로 대체",
+        "라인: 제품명 세로 높이 기준 50% 위치, stroke 0.3~0.5pt",
+        "내용량 표기: 하단 여백 위치"
+      ]
+    },
+    "파우치": {
+      "description": "파우치 포장재 (Pouch)",
+      "key_rules": [
+        "전면·후면 구성으로 평가",
+        "컬러박스: 하단에 위치, 세로 면적의 1/4 수준",
+        "심볼 스케일: 가로폭 기준 18~20%",
+        "필수 표시사항(성분·사용법·제조업자 등)이 후면에 포함되어야 함",
+        "사방간격 통일 필수"
+      ]
+    }
+  },
+  "category_groups": {
+    "뷰티": ["뷰티-앱솔루트", "뷰티-스탠다드", "뷰티-색조"],
+    "헤어&바디": ["헤어바디-앱솔루트", "헤어바디-스탠다드", "헤어에센스", "옴므"],
+    "기타": ["건강기능식품", "식품", "리빙"]
+  },
+  "color_system": {
+    "main_colors": [
+      {"name": "애터미 블루", "pantone": "PANTONE 2995C", "hex": "#00B5EF", "rgb": {"r": 0, "g": 181, "b": 239}},
+      {"name": "애터미 화이트", "hex": "#FFFFFF", "rgb": {"r": 255, "g": 255, "b": 255}},
+      {"name": "애터미 라이트그레이", "pantone": "PANTONE Cool Gray 5C", "hex": "#999DA0", "rgb": {"r": 153, "g": 157, "b": 160}},
+      {"name": "애터미 다크그레이", "pantone": "PANTONE Cool Gray 9C", "hex": "#6E6E6E", "rgb": {"r": 110, "g": 110, "b": 110}}
+    ]
+  },
+  "category_rules": {
+    "뷰티-앱솔루트": {
+      "guide_available": true,
+      "description": "애터미 앱솔루트 프리미엄 뷰티 라인. 전면: ATOMY ABSOLUTE(금박) + 라인명 + 영문품목명 + 카피 + 내용량. 후면: atomy美 심볼(블루) + 국/영문제품명 + 표시사항. 전면 채점 시 심볼이 없는 것이 정상.",
+      "bi_logo": {
+        "color": "앱솔루트 금박 — 사진에서 흰색·크림·밝은회색으로 보여도 금박으로 인정",
+        "scale": "가로폭 기준 50% 이상",
+        "note": "'ATOMY ABSOLUTE' 텍스트 BI 필수. ABSOLUTE 없으면 0점. atomy美 심볼이 전면에 보여도 0점"
+      },
+      "atomy_symbol": {
+        "color": "애터미 블루 (#00B5EF)",
+        "scale": "가로폭 기준 20~30% 이상",
+        "note": "후면 전용. 전면에 없는 것이 정상. 전면에 보이면 0점 처리"
+      },
+      "front_face_layout": {
+        "elements_order": ["BI(ATOMY ABSOLUTE, 금박)", "라인명(CellActive 등, 소형, 금박)", "영문 품목명(LOTION·TONER 등, 중형)", "카피(소형)", "내용량(최하단)"],
+        "no_atomy_symbol_on_front": true,
+        "no_color_box": true
+      },
+      "product_name": {
+        "primary_language": "국문 우선 (배치 우선순위)",
+        "font": "애터미 M",
+        "korean_min_pt": 5,
+        "english_min_pt": 8.5,
+        "stroke": "0.2pt 이상",
+        "size_relationship": "영문(8.5pt↑) ≥ 국문(5pt↑) — 영문이 크거나 같음",
+        "size_relationship_rule": "영문이 국문보다 크거나 같아야 함. 국문이 영문보다 더 크면 가이드 위반"
+      },
+      "line_box": {
+        "color": "앱솔루트 금박",
+        "stroke_pt": "2.0pt 이상",
+        "scale": "단박스 세로 길이의 33% (라인명·품목명·영문카피 삽입)"
+      },
+      "line_name": {"font": "애터미 L", "min_pt": 7},
+      "copy": {"font": "애터미 L", "min_pt": 4.5},
+      "content_amount": {"font": "애터미 L", "min_pt": 7},
+      "functional_description": {"font": "애터미 M", "min_pt": 4.5},
+      "required_elements": [
+        "앱솔루트 BI 로고 (금박 계열)",
+        "애터미 심볼 (블루)",
+        "라인명 표기",
+        "국문/영문 제품명 (국문 우선)",
+        "기능성 표기 (해당 제품에 한함)",
+        "내용량 표기 (법규사항)",
+        "분리배출 마크 (가로기준 8mm 이상, 법규사항)"
+      ],
+      "layout": {
+        "spacing": "사방간격 동일 / 파일 기준 통일",
+        "line_position": "제품명 세로 높이 기준 50% 위치"
+      }
+    },
+    "뷰티-스탠다드": {
+      "guide_available": true,
+      "description": "애터미 스탠다드 뷰티 라인 (The Fame, Acne Clear Expert 등). 전면: ATOMY 로고(용기 색상에 따라 블루 또는 화이트) + 영문품목명 + 구분선 + 카피 + 내용량. 후면: atomy美 심볼. 전면에 심볼 없는 것 정상.",
+      "bi_logo": {
+        "scale": "가로폭 기준 50% 이상",
+        "color_by_container": {
+          "white_light_container": "애터미 블루 (#00B5EF) — 흰색·밝은색 용기에는 블루 ATOMY 로고 사용",
+          "colored_container": "화이트(WHITE) — 컬러 용기에는 흰색 ATOMY 로고 사용",
+          "other": "블루·화이트 이외 색상 사용 시 반드시 본사 디자인팀 확인 필요"
+        },
+        "note": "ATOMY 텍스트 로고. 용기 바탕색에 따라 블루 또는 화이트 중 하나. 블루·화이트 외 색상은 디자인팀 승인 없이 사용 불가"
+      },
+      "atomy_symbol": {
+        "color": "애터미 블루 (#00B5EF)",
+        "scale": "가로폭 기준 20~25% 이상",
+        "note": "전면에 ATOMY 텍스트 로고 또는 atomy美 심볼 중 하나 사용 가능. 둘 다 허용"
+      },
+      "front_face_layout": {
+        "elements_order": ["BI(ATOMY 텍스트 또는 atomy美 심볼, 블루 또는 화이트)", "영문 품목명(TONER·LOTION 등)", "구분선(가로, 0.3pt, 품목명 30%)", "카피", "내용량(최하단)"],
+        "logo_options": "ATOMY 텍스트 로고 OR atomy美 심볼 (둘 다 허용, ABSOLUTE 있으면 0점)",
+        "no_color_box": true
+      },
+      "product_name": {
+        "primary_language": "국문 우선 (배치 우선순위)",
+        "font": "애터미 M",
+        "korean_min_pt": 5,
+        "english_min_pt": 6,
+        "color": "컨셉 컬러 (제품별 색상)",
+        "size_relationship": "영문(6pt↑) ≥ 국문(5pt↑) — 비슷하거나 영문이 약간 큼",
+        "size_relationship_rule": "영문이 국문보다 크거나 같아야 함. 크기가 매우 비슷해도 허용"
+      },
+      "line_name": {"font": "애터미 L", "min_pt": 6, "color": "애터미 다크그레이"},
+      "functional_description": {"font": "애터미 M", "min_pt": 4.5, "color": "컨셉 컬러"},
+      "copy": {"font": "DINOT-L", "min_pt": 4.5, "color": "애터미 다크그레이"},
+      "content_amount": {"font": "애터미 L", "min_pt": 6, "color": "애터미 다크그레이"},
+      "line_decoration": {
+        "color": "애터미 다크그레이",
+        "stroke_max_pt": 0.3,
+        "length": "제품명 길이 scale 30%"
+      },
+      "line_box": {
+        "bottle_box": {"color": "컨셉 컬러", "stroke_max_pt": 1.7, "note": "Bottle 타입 단박스 전면 — 전체 문안 삽입"},
+        "jar_box": {"color": "화이트", "scale": "가로폭 기준 75% 축소", "note": "Jar 타입 단박스 전면 — 전체 문안 삽입"}
+      },
+      "required_elements": [
+        "ATOMY BI 로고 (다크그레이)",
+        "애터미 심볼 (블루)",
+        "라인명 표기",
+        "국문/영문 제품명 (국문 우선)",
+        "기능성 표기 (해당 제품에 한함)",
+        "내용량 표기 (법규사항)",
+        "분리배출 마크 (가로기준 8mm 이상, 법규사항)"
+      ],
+      "layout": {
+        "spacing": "사방간격 동일 / 파일 기준 통일"
+      }
+    },
+    "뷰티-색조": {
+      "guide_available": true,
+      "description": "애터미 색조라인 뷰티 (Stick·Bottle·Pact 타입 색조 제품). 제품 형태별로 BI 색상과 심볼 스케일이 다름.",
+      "product_type_rules": {
+        "pact": {
+          "bi_logo_color": "은박(silver foil) — 팩트 전면 BI 로고, 제품명, 라인, 카피 모두 은박 적용",
+          "atomy_symbol_scale": "가로폭 기준 25% 이상 (밀라벨 기준)",
+          "note": "팩트 전면은 은박 인쇄. 후면 밀라벨에 심볼+제품명+호수+표시사항 배치"
+        },
+        "bottle": {
+          "bi_logo_color": "컨셉 컬러",
+          "atomy_symbol_scale": "가로폭 기준 25~30% 이상",
+          "note": "배면 컬러에 따라 색상 변경 가능"
+        },
+        "stick": {
+          "bi_logo_color": "컨셉 컬러",
+          "atomy_symbol_scale": "가로폭 기준 70% 이상 (스틱 용기 후면 — 전체 카테고리 중 가장 큰 비율)",
+          "atomy_symbol_color": "애터미 다크그레이 (밑타가 다양한 색조제품일 경우 그레이로 표기)",
+          "note": "스틱 용기 후면의 심볼은 가로폭의 70% 이상으로 매우 크게 적용"
+        }
+      },
+      "bi_logo": {
+        "color": "제품 형태별 상이 — 팩트: 은박 / Bottle: 컨셉 컬러 / Stick: 컨셉 컬러",
+        "scale": "가로폭 기준 50% 이상 (단박스 전면 기준)"
+      },
+      "atomy_symbol": {
+        "color": "다크그레이 또는 컨셉 컬러 (색조 제품 특성에 따라 그레이로 표기 가능)",
+        "scale": "가로폭 기준 20~70% (제품 형태별 상이 — 위 product_type_rules 참조)"
+      },
+      "product_name": {
+        "primary_language": "국문 우선 (배치 우선순위)",
+        "font": "애터미 M",
+        "korean_min_pt": 5,
+        "english_min_pt": 6,
+        "color": "컨셉 컬러",
+        "size_relationship": "영문(6pt↑) ≥ 국문(5pt↑) — 비슷하거나 영문이 약간 큼",
+        "size_relationship_rule": "영문이 국문보다 크거나 같아야 함"
+      },
+      "shade_number": {
+        "required": true,
+        "note": "호수(shade number) 표기 필수 — 색조 제품 법규사항",
+        "font": "애터미 M",
+        "min_pt": 5
+      },
+      "functional_description": {
+        "color": "앱솔루트 금분 또는 컨셉 컬러",
+        "font": "애터미 M",
+        "min_pt": 4.5
+      },
+      "copy": {"font": "DINOT-L 또는 애터미 M", "min_pt": 4.5},
+      "content_amount": {"font": "애터미 L", "min_pt": 5},
+      "required_elements": [
+        "BI 로고 (컨셉 컬러 또는 라인별 BI)",
+        "애터미 심볼",
+        "국문/영문 제품명 (국문 우선)",
+        "호수(shade number) 표기 — 색조 제품 필수",
+        "기능성 표기 (해당 제품에 한함)",
+        "내용량 표기 (법규사항)",
+        "분리배출 마크 (법규사항)"
+      ],
+      "layout": {
+        "spacing": "사방간격 동일",
+        "line": "가로 형태로 적용, stroke 0.3pt 이하, 제품명 길이 scale 30%"
+      }
+    },
+    "헤어바디-앱솔루트": {
+      "guide_available": true,
+      "description": "애터미 앱솔루트 프리미엄 헤어&바디 라인 (Shampoo, Treatment 등)",
+      "absolute_bi": {
+        "color": "애터미 다크그레이",
+        "scale": "가로폭 기준 40~50% 이상"
+      },
+      "atomy_symbol": {
+        "color": "애터미 블루",
+        "scale": "가로폭 기준 30~35% 이상"
+      },
+      "line_box": {
+        "color": "컨셉 컬러",
+        "stroke_pt": 2.4,
+        "note": "내 라인명, 품목명, 영문카피 삽입"
+      },
+      "product_name": {
+        "primary_language": "국문 우선 (배치 우선순위)",
+        "english_front_min_pt": 20,
+        "korean_min_pt": 10,
+        "english_side_min_pt": 12,
+        "font": "애터미 M",
+        "color": "컨셉 컬러",
+        "size_relationship": "영문(20pt↑, 전면) >> 국문(10pt↑) — 영문이 약 2배 큼",
+        "size_relationship_rule": "전면(전면구성)에서는 영문 제품명이 국문보다 약 2배 크게 표기되어야 함. 후면에서는 국문과 영문이 비슷한 크기로 병기"
+      },
+      "copy": {"font": "애터미 L", "min_pt": 10, "note": "첫 글자만 대문자"},
+      "content_amount": {"font": "애터미 L", "stroke_pt": 0.2, "min_pt": 11},
+      "functional_description": {"font": "Noto Sans CJK Bold", "min_pt": 7.5},
+      "required_elements": [
+        "ATOMY ABSOLUTE BI (다크그레이)",
+        "애터미 심볼 (블루)",
+        "영문/국문 제품명 표기",
+        "기능성 문구",
+        "Line Box (컨셉 컬러, stroke 2.4pt)",
+        "국/영문 표시사항 (성분/사용법/제조업자/책임판매업자)",
+        "내용량 표기 (법규사항)",
+        "분리배출 마크 (8mm 이상, 법규사항)"
+      ],
+      "layout": {
+        "spacing": "사방간격 동일 / a: 간격 동일 / b: 간격 동일"
+      }
+    },
+    "헤어바디-스탠다드": {
+      "guide_available": true,
+      "description": "애터미 스탠다드 헤어&바디 라인 (Ultra Rich Body Wash/Cream 등)",
+      "atomy_symbol": {
+        "color": "애터미 블루",
+        "scale": "가로폭 기준 20~35% 이상 (용기 사이즈에 따라)"
+      },
+      "atomy_title": {
+        "color": "애터미 다크그레이",
+        "font": "애터미 M",
+        "scale": "가로폭 기준 20~35% 이상"
+      },
+      "product_name": {
+        "primary_language": "국문/영문 병기 (국문 우선)",
+        "english_min_pt": 12,
+        "korean_min_pt": 8,
+        "font": "애터미 M",
+        "stroke": "0.2pt / 가운데정렬",
+        "color": "컨셉 컬러",
+        "size_relationship": "영문(12pt↑) > 국문(8pt↑) — 영문이 약 1.5배 큼",
+        "size_relationship_rule": "영문 제품명이 국문보다 크게 표기되어야 함. 국문이 영문보다 크면 가이드 위반"
+      },
+      "line_decoration": {
+        "color": "애터미 다크그레이",
+        "stroke_pt": 0.3,
+        "position": "영문 제품명 세로 높이 기준 50%"
+      },
+      "copy": {"font": "애터미 M", "min_pt": 6, "note": "첫 글자만 대문자"},
+      "content_amount": {"font": "애터미 L", "stroke_pt": 0.2, "min_pt": 7},
+      "required_elements": [
+        "애터미 심볼 (블루)",
+        "애터미 타이틀 (ATOMY)",
+        "영문/국문 제품명 (국문 우선)",
+        "국/영문 표시사항 (성분/사용법/제조업자/책임판매업자)",
+        "내용량 표기 (법규사항)",
+        "분리배출 마크 (8mm 이상, 법규사항)"
+      ],
+      "layout": {
+        "spacing": "사방간격 동일 / 좌우간격 동일",
+        "product_bi_scale": "전면 사이즈의 70~80%, 좌측 정렬"
+      }
+    },
+    "헤어에센스": {
+      "guide_available": true,
+      "description": "애터미 헤어에센스 라인 (Tube/Bottle 타입)",
+      "atomy_symbol": {
+        "color": "애터미 블루",
+        "scale": "가로폭 기준 30~35% 이상 (단박스), 30% 이상 (용기 후면)"
+      },
+      "atomy_title": {
+        "color": "애터미 다크그레이",
+        "font": "애터미 M",
+        "scale": "가로폭 기준 35% 이상"
+      },
+      "product_name": {
+        "primary_language": "국문 우선 (배치 우선순위)",
+        "color": "Pantone 2116C (테라코타/브라운 계열)",
+        "font": "애터미 M",
+        "stroke": "0.2pt / 가운데정렬",
+        "korean_min_pt": 8,
+        "english_min_pt": 12,
+        "size_relationship": "영문(12pt↑) > 국문(8pt↑) — 영문이 약 1.5배 큼",
+        "size_relationship_rule": "단박스 전면에서는 영문이 국문보다 크게 표기. 용기 후면에서는 국문과 영문이 동일 크기(8pt)로 병기"
+      },
+      "line_decoration": {
+        "color": "애터미 다크그레이",
+        "stroke_pt": 0.3,
+        "position": "제품명 세로 높이 기준 50%"
+      },
+      "graphic": {
+        "color": "Pantone 7444C",
+        "size": "영문카피와 용량표기 사이 간격의 40%",
+        "position": "영문카피와 용량표기 중간 가운데 정렬"
+      },
+      "copy": {"font": "애터미 M", "min_pt": 6, "note": "첫 글자만 대문자"},
+      "content_amount": {"font": "애터미 L", "stroke_pt": 0.2, "min_pt": 8},
+      "required_elements": [
+        "애터미 심볼 (블루)",
+        "애터미 타이틀",
+        "제품명 (Pantone 2116C 계열)",
+        "국/영문 표시사항",
+        "내용량 표기 (법규사항)",
+        "분리배출 마크 (8mm 이상, 법규사항)"
+      ],
+      "layout": {
+        "spacing": "사방간격 동일 / 파일 기준 통일"
+      }
+    },
+    "옴므": {
+      "guide_available": true,
+      "description": "애터미 옴므(Homme) 라인 — 스탠다드 및 색조라인",
+      "standard_line": {
+        "atomy_symbol": {"color": "애터미 블루", "scale": "가로폭 기준 30~35% 이상"},
+        "product_name": {
+          "color": "컨셉 컬러",
+          "font": "애터미 M",
+          "stroke": "0.2pt",
+          "korean_min_pt": 5,
+          "english_min_pt": 12,
+          "size_relationship": "영문(12pt↑) >> 국문(5pt↑) — 영문이 훨씬 큼",
+          "size_relationship_rule": "전면에서 영문이 국문보다 훨씬 크게 표기됨. 국문이 영문보다 크거나 비슷하면 가이드 위반"
+        }
+      },
+      "color_line": {
+        "note": "용기(container)와 단박스(box)의 색상 체계가 다름 — 반드시 구분하여 적용",
+        "container": {
+          "print_color": "화이트 1도로 통일 (단색 인쇄)",
+          "all_elements_color": "화이트 (모든 텍스트·BI 로고·심볼 포함)",
+          "atomy_symbol": {"color": "화이트", "scale": "가로폭 기준 30% 이상"},
+          "bi_logo": {"color": "화이트", "scale": "가로폭 기준 30% 이상"},
+          "product_name": {"color": "화이트", "font": "DINOT-M", "min_pt": 7},
+          "shade_number": {"color": "화이트", "font": "DINOT-L", "stroke_pt": 0.5, "size_rule": "제품명의 2배 크기"},
+          "content_amount": {"color": "화이트", "font": "DINOT-L", "stroke_max_pt": 0.2, "min_pt": 5},
+          "line_box": {"color": "화이트", "scale": "전면 가로폭의 80% 이하", "stroke_range": "1~2pt"}
+        },
+        "box": {
+          "main_color": "Pantone 2728C (딥 블루/네이비)",
+          "atomy_symbol": {"color": "애터미 블루", "scale": "가로폭 기준 20% 이상"},
+          "bi_logo": {"color": "Pantone 2728C", "scale": "가로폭 기준 50% 이상"},
+          "product_name": {"color": "Pantone 2728C", "font": "애터미 M", "min_pt": 5},
+          "shade_number": {"color": "Pantone 2728C", "font": "DINOT-L", "stroke_pt": 0.5, "size_rule": "제품명의 2배 크기"},
+          "content_amount": {"color": "Pantone 2728C", "font": "DINOT-L", "stroke_max_pt": 0.2, "min_pt": 6},
+          "line_box": {"color": "Pantone 2728C", "scale": "전면 가로폭의 80% 이하", "stroke_range": "1~2pt"}
+        }
+      },
+      "functional_description": {
+        "color": "용기: 화이트 / 단박스: Pantone 2728C",
+        "font": "DINOT-M",
+        "min_pt": 4.5
+      },
+      "required_elements": [
+        "애터미 심볼 (용기: 화이트 / 단박스: 블루)",
+        "BI 로고 (용기: 화이트 / 단박스: Pantone 2728C)",
+        "국문/영문 제품명 (국문 우선)",
+        "호수(shade number) 표기 — 색조 필수, 제품명의 2배 크기",
+        "기능성 표기",
+        "내용량 표기 (법규사항)",
+        "분리배출 마크 (법규사항)"
+      ],
+      "layout": {
+        "spacing": "사방간격 동일",
+        "upper_spacing": "심볼 높이와 동일 간격",
+        "side_spacing": "심볼 폭의 1/2"
+      }
+    },
+    "건강기능식품": {
+      "guide_available": true,
+      "description": "애터미 건강기능식품 패키지",
+      "atomy_symbol": {"color": "애터미 블루", "scale": "가로폭 기준 20%"},
+      "certification_marks": ["건강기능식품 인증마크", "GMP 인증마크"],
+      "certification_mark_color": "애터미 라이트그레이 (#999DA0)",
+      "color_box_ratio": "세로 전체 면적의 1/3 (가로형 중·대) 또는 1/4 (세로형 소)",
+      "color_box_color": "영문제품명 서브 컬러 동일사용",
+      "product_name": {
+        "primary_language": "국문 우선",
+        "korean_min_pt": 25,
+        "korean_large_min_pt": 30,
+        "english_min_pt": 14,
+        "english_large_min_pt": 20,
+        "stroke": "0.3pt",
+        "font": "애터미 M",
+        "size_relationship": "국문(25~30pt↑) > 영문(14~20pt↑) — 국문이 약 1.5배 큼",
+        "size_relationship_rule": "국문 제품명이 영문보다 명확히 크게 표기되어야 함. 영문이 국문보다 크거나 비슷하면 가이드 위반"
+      },
+      "copy": {"font": "애터미 M", "min_pt": 10, "color": "영문제품명 서브 컬러"},
+      "content_amount": {"color": "WHITE (#FFFFFF)", "font": "애터미 M"},
+      "main_image_scale": "가로폭 기준 30~45%",
+      "legal_requirements": [
+        "건강기능식품 유형 표기 필수 (법규)",
+        "내용량 표기 필수 (흰색, 법규)",
+        "건강기능식품 인증마크 표기 필수"
+      ],
+      "required_elements": [
+        "atomy美 로고 (블루)",
+        "제품명 국문/영문",
+        "건강기능식품 인증마크 + GMP 마크",
+        "내용량/함량 표기 (법규사항)",
+        "컨셉 이미지"
+      ]
+    },
+    "식품": {
+      "guide_available": true,
+      "description": "애터미 식품 패키지",
+      "atomy_symbol": {"color": "애터미 블루", "scale": "가로폭 기준 12~18%"},
+      "certification_marks": ["HACCP", "유기농 인증 (해당 제품)"],
+      "certification_mark_color": "애터미 라이트그레이 또는 화이트",
+      "color_box_ratio": "세로 전체 면적의 1/4 (소) 또는 1/3 (대)",
+      "product_name": {
+        "primary_language": "국문 우선",
+        "korean_min_pt": 25,
+        "english_min_pt": 14,
+        "stroke": "0.25~0.4pt",
+        "font": "애터미 M",
+        "size_relationship": "국문(25pt↑) > 영문(14pt↑) — 국문이 약 1.8배 큼",
+        "size_relationship_rule": "국문 제품명이 영문보다 명확히 크게 표기되어야 함. 영문이 국문보다 크거나 비슷하면 가이드 위반"
+      },
+      "content_amount": {"color": "WHITE (#FFFFFF)", "font": "애터미 M"},
+      "main_image_scale": "가로폭 기준 30~35%",
+      "legal_requirements": [
+        "식품 유형 표기 필수 (법규)",
+        "내용량 표기 필수 (흰색, 법규)"
+      ],
+      "required_elements": [
+        "atomy美 로고 (블루)",
+        "제품명 국문/영문",
+        "인증 마크 (HACCP 등 해당 인증)",
+        "내용량/함량 표기 (법규사항)",
+        "컨셉 이미지"
+      ]
+    },
+    "리빙": {
+      "guide_available": true,
+      "description": "애터미 리빙 패키지",
+      "sub_color": "PANTONE 317C (#AAD9DE, 민트 계열)",
+      "product_name": {
+        "primary_language": "국문 우선",
+        "korean_min_pt": 31,
+        "english_min_pt": 31,
+        "stroke": "0.5pt",
+        "font": "애터미 M"
+      },
+      "subtitle": {"min_pt": 14, "stroke": "0.3pt"},
+      "copy": {"min_pt": 9},
+      "certification_marks": ["KC 인증 (해당 제품에 한함)"],
+      "required_elements": [
+        "atomy美 로고",
+        "제품명 국문/영문",
+        "인증 마크 (해당 시)",
+        "내용량/규격 표기",
+        "컨셉 이미지"
+      ]
+    }
+  },
+  "scoring_criteria": [
+    {
+      "id": "logo",
+      "name": "로고 및 심볼",
+      "name_en": "Logo & Symbol",
+      "max_score": 15,
+      "description": "BI 로고가 선택한 카테고리에 맞는지 평가. 카테고리와 로고 불일치 시 0점. 뷰티 용기 전면에 atomy美 심볼 없는 것은 정상. 금박은 사진에서 흰색으로 보일 수 있음.",
+      "checklist": [
+        "【카테고리 일치 확인 — 가장 중요】 선택 카테고리별 올바른 BI 로고: 뷰티-앱솔루트→ATOMY ABSOLUTE(갈색/금박 계열, 사진에서 흰색도 금박으로 인정), 뷰티-스탠다드→ATOMY 텍스트(블루 또는 화이트, 용기 색상에 따라 결정). 카테고리 불일치 시 이 항목 0점",
+        "뷰티-스탠다드 로고 색상 규칙: 흰색·밝은색 용기→애터미 블루(#00B5EF) 로고 정상, 컬러·어두운색 용기→흰색 로고 정상. 블루·흰색 외 다른 색상 로고는 감점 + 피드백에 '본사 디자인팀 확인 필요' 명시",
+        "뷰티-앱솔루트 금박 로고는 사진에서 흰색·크림·밝은회색으로 보일 수 있음 — 금박으로 인정",
+        "뷰티·헤어바디 용기 전면에 atomy美 심볼이 없는 것은 가이드 정상 — 심볼은 후면에만 있음, 전면에 없어도 감점 안 함",
+        "로고가 상단 규정 위치에 배치되어 있는지"
+      ]
+    },
+    {
+      "id": "colorbox",
+      "name": "컬러박스 / Line Box / 구분선",
+      "name_en": "Color Box / Line Box / Divider",
+      "max_score": 25,
+      "description": "용기 종류에 따라 평가 기준이 다름. 단상자(박스): 컬러박스 또는 Line Box 비율·색상·stroke 평가. 용기·파우치: 컬러박스 없음 — 구분선(가로/세로 0.3pt)과 라벨 레이아웃으로 평가.",
+      "note_packaging": "가이드 확인 — 컬러박스는 단상자에만 있음: 건강기능식품·식품(세로 1/3~1/4), 뷰티 단상자(Line Box 1.7~2.4pt). 용기(병·튜브·자·파우치)에는 컬러박스 없음(가이드 p.9·11·13·15·17·19·21). 용기 타입인데 컬러박스 없다고 감점하지 말 것.",
+      "checklist": [
+        "[단상자 해당] 컬러박스 또는 Line Box가 존재하는지 — 건강기능식품·식품 단상자는 필수, 뷰티·헤어바디 단상자는 Line Box 필수",
+        "[단상자 해당] 컬러박스 세로 높이가 1/3(33%) 또는 1/4(25%) 수준인지 (카테고리별 차이 있음). Line Box는 앱솔루트 2.0~2.4pt, 스탠다드 1.7pt 이하",
+        "[단상자 해당] 컬러박스·Line Box 색상이 컨셉 컬러와 일치하는지",
+        "[용기·파우치 해당] 컬러박스 없음은 정상 — 구분선(가로 0.3pt, 제품명 길이의 30%)이 올바르게 적용되어 있는지 평가",
+        "[용기·파우치 해당] 라벨 영역의 요소 배치(로고·제품명·카피·내용량)가 균형 잡혀 있는지"
+      ]
+    },
+    {
+      "id": "typography",
+      "name": "제품명 텍스트 비율 및 타이포그래피",
+      "name_en": "Product Name Ratio & Typography",
+      "max_score": 25,
+      "description": "국문·영문 제품명의 시각적 크기 비율, 폰트 종류, 위계, stroke 적용 여부를 집중 평가.",
+      "checklist": [
+        "위 카테고리 전용 규칙의 제품명 크기 규칙에 따라 국문/영문 크기 관계가 올바른지",
+        "라인명 → 제품명 → 카피 → 내용량 순으로 폰트 크기 위계가 시각적으로 단계적으로 줄어드는지",
+        "제품명(국문·영문)에 stroke(외곽선)가 적용되어 텍스트가 선명하게 보이는지",
+        "국문·영문 제품명과 카피에 고딕 계열 산세리프 폰트(애터미 M/L 또는 DINOT 계열 추정)가 사용되었는지 — 세리프·손글씨·장식체 폰트는 위반. 수출국 현지 언어는 해당 언어에 맞는 적합 폰트 사용 허용",
+        "내용량 표기가 건강기능식품·식품은 흰색, 뷰티·헤어바디는 규정 색상으로 표기되어 있는지",
+        "【장평·자간·줄간격 품질】 텍스트의 장평(글자 가로폭 비율)이 과도하게 좁거나 늘어나 글자가 찌그러지거나 뭉개지지 않는지 — 정상 장평 범위 80~120% 기준, 이 범위를 벗어나면 감점. 자간(글자 간격)이 너무 좁아 글자끼리 겹치거나 붙어 가독성이 떨어지지 않는지. 줄간격(행간)이 너무 좁아 윗줄과 아랫줄 텍스트가 겹치거나 답답해 보이지 않는지 평가"
+      ]
+    },
+    {
+      "id": "required_elements",
+      "name": "필수 디자인 요소",
+      "name_en": "Required Design Elements",
+      "max_score": 15,
+      "description": "카테고리별 필수 포함 요소 및 존재하는 요소의 위치·레이아웃 적합성 평가. 인증마크는 필수가 아니며, 있을 경우에만 위치와 레이아웃이 가이드에 맞는지 확인한다.",
+      "checklist": [
+        "BI 로고가 존재하며, 가이드 규정 위치(상단)에 배치되어 있는지",
+        "국문·영문 제품명과 카피 문구가 표기되어 있는지",
+        "내용량(함량/규격) 표기가 있는지 (법규사항)",
+        "컨셉 이미지 또는 제품 관련 비주얼이 포함되어 있는지",
+        "[인증마크 선택 확인] 인증마크(GMP·건강기능식품·HACCP 등)가 이미지에 존재한다면, 가이드 규정 위치(인증마크 색상: 라이트그레이 또는 화이트, 위치: 상단 또는 지정 위치)에 맞게 배치되었는지 — 인증마크가 없으면 이 항목은 해당 없음(N/A)으로 처리하고 감점하지 않는다"
+      ]
+    },
+    {
+      "id": "layout",
+      "name": "레이아웃 여백 및 구성 균형",
+      "name_en": "Layout Balance & Spacing",
+      "max_score": 20,
+      "description": "사방 여백의 균일성, 요소 간 간격, 전체 구성 균형을 집중 평가. 단, 사진 촬영 조명·각도·반사로 인한 시각적 차이는 디자인 오류로 판단하지 않음.",
+      "checklist": [
+        "상·하·좌·우 여백(간격)이 균일한지 — 사진 조명·반사·촬영 각도로 인한 시각적 차이는 감점 대상 아님. 명백한 디자인 구조 불균형만 감점",
+        "【정렬 규정 — 위반 시 이 항목 0점 처리】 헤어바디-스탠다드·헤어에센스·옴므: 제품명·카피가 반드시 좌측 정렬이어야 함. 가운데 정렬이면 이 항목 즉시 0점 → 전체 불합격. / 헤어바디-앱솔루트: 가운데 정렬 허용. / 뷰티 전체: 가운데 정렬이 정상.",
+        "헤어바디 카테고리의 제품명에 컨셉컬러가 적용되어 있는지",
+        "헤어바디-스탠다드에서 'ABSOLUTE' 로고가 보이면 카테고리 불일치 → 로고 항목 0점 + 전체 불합격",
+        "텍스트 블록과 이미지 사이의 간격이 일관되고 겹치지 않는지",
+        "전반적인 레이아웃이 과밀하거나 과소하지 않고 애터미 미니멀 스타일을 유지하는지"
+      ]
+    }
+  ]
+}

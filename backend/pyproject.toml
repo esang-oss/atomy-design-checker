@@ -1,0 +1,16 @@
+[project]
+name = "atomy-design-checker-backend"
+version = "0.1.0"
+description = "애터미 패키지 디자인 가이드 준수도 자동 채점 서비스 — 백엔드"
+requires-python = ">=3.13"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

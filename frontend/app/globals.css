@@ -1,0 +1,22 @@
+@keyframes waveFlow {
+  0%   { background-position: 0% 0%; }
+  33%  { background-position: 100% 50%; }
+  66%  { background-position: 20% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+.wave-bg {
+  background: radial-gradient(ellipse at 80% 90%, #6AD4F8 0%, transparent 55%),
+              radial-gradient(ellipse at 10% 60%, #1A7BE0 0%, transparent 50%),
+              linear-gradient(160deg,
+                #001F8C 0%,
+                #0030B0 18%,
+                #0050C8 35%,
+                #0070D0 52%,
+                #0095DC 68%,
+                #00B5EF 82%,
+                #2AC8F5 100%
+              );
+  background-size: 300% 300%, 300% 300%, 400% 400%;
+  animation: waveFlow 20s ease-in-out infinite;
+}
