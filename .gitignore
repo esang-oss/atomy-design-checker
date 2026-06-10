@@ -29,5 +29,8 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Atomy Toolkit 내부 파일
+.claude/
+
 # 업로드된 이미지 (로컬 테스트용)
 uploads/
